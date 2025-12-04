@@ -1,0 +1,5 @@
+{
+    "appService.preDeployTask": "publish-release",
+    "appService.deploySubpath": "bin\\Release\\net8.0\\publish",
+    "appService.defaultWebAppToDeploy": "/subscriptions/dbe195fa-0a83-4897-809f-7a3c3f06ae40/resourceGroups/rg-whitakercentralus/providers/Microsoft.Web/sites/api-whitaker"
+}
